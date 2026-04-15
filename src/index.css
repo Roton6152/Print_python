@@ -1,0 +1,33 @@
+@import "tailwindcss";
+
+@theme {
+  --color-bento-bg: #0d1117;
+  --color-bento-card: #161b22;
+  --color-bento-border: #30363d;
+  --color-bento-text: #e6edf3;
+  --color-bento-muted: #8b949e;
+  --color-bento-accent-blue: #58a6ff;
+  --color-bento-accent-yellow: #ffeb3b;
+  --color-bento-accent-purple: #d2a8ff;
+  --color-bento-accent-green: #7ee787;
+  --color-bento-accent-orange: #ffa657;
+  
+  --font-sans: "Helvetica Neue", Arial, sans-serif;
+  --font-mono: "Courier New", Courier, monospace;
+}
+
+@layer base {
+  body {
+    @apply bg-bento-bg text-bento-text font-sans;
+  }
+}
+
+@layer components {
+  .bento-card {
+    @apply bg-bento-card border border-bento-border rounded-2xl p-6 flex flex-col justify-between transition-all duration-300 hover:border-bento-accent-blue/50;
+  }
+  
+  .code-block {
+    @apply bg-bento-bg p-3 rounded-lg font-mono text-bento-accent-purple text-sm border-l-4 border-[#3572A5];
+  }
+}
